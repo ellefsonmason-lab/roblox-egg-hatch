@@ -29,6 +29,7 @@ oddsLabel.Parent = gui
 local function addButton(amount: number, offset: number)
 	local label = `Hatch {amount}`
 	local button = Instance.new("TextButton")
+	button.Name = `Hatch{amount}`
 	button.AnchorPoint = Vector2.new(0.5, 1)
 	button.BackgroundColor3 = Color3.fromRGB(80, 160, 255)
 	button.Position = UDim2.new(0.5, offset, 1, -90)
