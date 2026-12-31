@@ -1,0 +1,19 @@
+{
+  "name": "roblox-egg-hatch",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "EggHatch": { "$path": "src/shared" }
+    },
+    "ServerScriptService": {
+      "EggHatchServer": { "$path": "src/server" },
+      "EggHatchExample": { "$path": "example/server" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "EggHatchClient": { "$path": "src/client" },
+        "EggHatchExample": { "$path": "example/client/Example.client.luau" }
+      }
+    }
+  }
+}
